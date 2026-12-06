@@ -1,0 +1,1 @@
+{"routes":[{"path":"/","title":"Home"},{"path":"/store","title":"Store"},{"path":"/product/:id","title":"Product"},{"path":"/cart","title":"Cart"},{"path":"/account","title":"Account"},{"path":"/auth","title":"Sign in"}]}
